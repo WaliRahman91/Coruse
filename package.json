@@ -1,0 +1,11 @@
+{
+  "name": "course-evaluation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node fill.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}

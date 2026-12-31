@@ -1,0 +1,22 @@
+# Installed packages
+node_modules/
+
+# Browser profile: holds the portal login session
+chrome-profile/
+
+# Your own answers and records
+courses.json
+answers.json
+commands.txt
+results.json
+*.log
+logs/
+
+# Screenshots and saved pages
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.html
+
+.env
